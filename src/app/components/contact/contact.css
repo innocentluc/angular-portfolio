@@ -1,0 +1,149 @@
+/* ===== CONTACT PAGE STYLES ===== */
+
+.row{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-gap: 40px;
+    margin-top: 50px;
+    
+
+}
+
+.contact-left{
+    flex-basis: 35%;
+}
+.contact-right{
+    flex-basis: 60%;
+}
+.contact-left p{
+    display: flex;
+    align-items: center;
+    font-size: 18px;
+    
+}
+.contact-left p i{
+    color: #ff004f;
+    font-size: 20px;
+    margin-right: 10px;
+
+
+}
+.btn.btn2{
+    display: inline-block;
+    background: red;
+    color: white;
+    border-radius: 12px;
+}
+.contact-right form{
+    width: 100%;
+}
+form input, textarea{
+    width: 100%;
+    outline: none;
+    background-color: #262626;
+    padding: 10px;
+    margin: 10px 0;
+    color: white;
+    border-radius: 6px;
+    font-size: 18px;
+}
+form .btn2{
+    padding: 14px 60px;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+#contact {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 0;
+}
+
+#contact .container {
+    width: 100%;
+    max-width: 900px;
+    padding: 0 80px;
+}
+
+#contact .row {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.contact-left {
+    flex-basis: 40%;
+    text-align: center;
+}
+
+.contact-left h1 {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+.contact-left p {
+    font-size: 16px;
+    color: #aaa;
+    margin: 10px 0;
+}
+
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-icons .icon {
+    width: 50px;
+    height: 50px;
+    background: rgba(255, 0, 0, 0.1);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #ff0000;
+    font-size: 24px;
+    transition: all 0.3s ease;
+}
+
+.social-icons .icon:hover {
+    background: rgba(255, 0, 0, 0.2);
+    transform: translateY(-3px);
+}
+
+.contact-right {
+    flex-basis: 40%;
+}
+
+.contact-right form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+@media (max-width: 768px) {
+    #contact .container {
+        padding: 0 40px;
+    }
+
+    #contact .row {
+        gap: 30px;
+    }
+
+    .contact-left {
+        flex-basis: 100%;
+    }
+
+    .contact-right {
+        flex-basis: 100%;
+    }
+
+    .contact-left h1 {
+        font-size: 26px;
+    }
+}

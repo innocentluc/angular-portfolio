@@ -1,0 +1,151 @@
+<main class="container">
+    <section id="about-section">
+        <div class="about-header">
+            <h2>About Me</h2>
+            <p>Software Developer | Mobile & Web Applications</p>
+        </div>
+
+        <div class="about-content">
+            <div class="about-col-1">
+                <img src="/images/profile/innoIT.png" alt="Innocent Aganyi" class="about-image">
+            </div>
+
+            <div class="about-col-2">
+                <div class="about-bio">
+                    <h3>Hi, I'm Innocent Aganyi</h3>
+                    <p>
+                        I'm a software developer studying at Lincoln University College (Nsuk campus)
+                        I am a graduate of Torofin Software Engineering Bootcamp and currently enrolled in mobile
+                        app development program with Bincom Academy. I specialize in building
+                        user-focused web and mobile applications, combining problem-solving skills with clean,
+                        accessible design and modern development practices. I'm passionate about learning new
+                        technologies and creating solutions that solve real user needs.
+                    </p>
+                </div>
+
+                <div class="tabs-container">
+                    <div class="tab-buttons">
+                        <button class="tab-link" [class.active-link]="activeTab === 'skills'"
+                            (click)="setActiveTab('skills')">
+                            <i class='bx bxs-star'></i> Skills
+                        </button>
+                        <button class="tab-link" [class.active-link]="activeTab === 'experience'"
+                            (click)="setActiveTab('experience')">
+                            <i class='bx bxs-briefcase'></i> Experience
+                        </button>
+                        <button class="tab-link" [class.active-link]="activeTab === 'education'"
+                            (click)="setActiveTab('education')">
+                            <i class='bx bxs-book'></i> Education
+                        </button>
+                    </div>
+
+                    <div class="tab-content" [class.show]="activeTab === 'skills'" [class.hide]="activeTab !== 'skills'"
+                        id="skills">
+                        <div class="content-grid">
+                            <div class="content-item">
+                                <i class='bx bxs-paint'></i>
+                                <h4>UI/UX Design</h4>
+                                <p>Designing Web/App interfaces with user experience at the core</p>
+                            </div>
+                            <div class="content-item">
+                                <i class='bx bxl-html5'></i>
+                                <h4>Web Development</h4>
+                                <p>Building responsive and modern web applications</p>
+                            </div>
+                            <div class="content-item">
+                                <i class='bx bxs-mobile'></i>
+                                <h4>App Development</h4>
+                                <p>Creating cross-platform mobile</p>
+                                apps with Cordova
+                            </div>
+                            <div class="content-item">
+                                <i class='bx bxl-javascript'></i>
+                                <h4>JavaScript</h4>
+                                <p>Full-stack JavaScript development for web & mobile</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" [class.show]="activeTab === 'experience'"
+                        [class.hide]="activeTab !== 'experience'" id="experience">
+                        <div class="content-list">
+                            <div class="content-item-list">
+                                <div class="item-header">
+                                    <i class='bx bxs-briefcase'></i>
+                                    <h4>Technical Skills</h4>
+                                </div>
+                                <p>Advanced analytical thinking and problem-solving capabilities</p>
+                            </div>
+                            <div class="content-item-list">
+                                <div class="item-header">
+                                    <i class='bx bxs-cog'></i>
+                                    <h4>Development Expertise</h4>
+                                </div>
+                                <p>End-to-end web and mobile application development</p>
+                            </div>
+                            <div class="content-item-list">
+                                <div class="item-header">
+                                    <i class='bx bxs-user'></i>
+                                    <h4>Soft Skills</h4>
+                                </div>
+                                <p>Critical thinking, communication, and collaborative teamwork</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tab-content" [class.show]="activeTab === 'education'"
+                        [class.hide]="activeTab !== 'education'" id="education">
+                        <div class="content-list">
+                            <div class="content-item-list education-item">
+                                <div class="item-header">
+                                    <i class='bx bxs-calendar'></i>
+                                    <div>
+                                        <h4>2026 - Present</h4>
+                                        <p class="item-place">Bincom Academy</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-item-list education-item">
+                                <div class="item-header">
+                                    <i class='bx bxs-calendar'></i>
+                                    <div>
+                                        <h4>2023 - 2025</h4>
+                                        <p class="item-place">Torofin Software Engineering Bootcamp</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-item-list education-item">
+                                <div class="item-header">
+                                    <i class='bx bxs-calendar'></i>
+                                    <div>
+                                        <h4>2023 - Present</h4>
+                                        <p class="item-place">Lincoln University College (Medicine Department)</p>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="content-item-list education-item">
+                                <div class="item-header">
+                                    <i class='bx bxs-calendar'></i>
+                                    <div>
+                                        <h4>2014 - 2020</h4>
+                                        <p class="item-place">Roschris High School</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA Section -->
+        <section id="about-cta">
+            <h3>Let's Collaborate</h3>
+            <p>Ready to see what I can do? Check out my native app demos or get in touch!</p>
+            <div class="cta-buttons-about">
+                <a href="native.html" class="btn-primary">View Native Demos</a>
+                <a href="contact.html" class="btn-secondary">Contact Me</a>
+            </div>
+        </section>
+    </section>
+</main>

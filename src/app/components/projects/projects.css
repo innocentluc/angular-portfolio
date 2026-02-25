@@ -1,0 +1,298 @@
+/* ===== PROJECTS PAGE STYLES ===== */
+
+/* Hero Section */
+#projects-hero {
+    padding: 60px 0 40px;
+    text-align: center;
+}
+
+.projects-header h2 {
+    font-size: 36px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 10px;
+}
+
+.projects-subtitle {
+    font-size: 16px;
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+/* Projects Grid Section */
+#projects-grid-section {
+    padding: 40px 0 80px;
+}
+
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+/* Project Card */
+.project-card {
+    background: linear-gradient(135deg, #1a1a1a 0%, #262626 100%);
+    border: 1px solid #333;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover {
+    border-color: #ff0000;
+    box-shadow: 0 10px 30px rgba(255, 0, 0, 0.15);
+    transform: translateY(-8px);
+}
+
+/* Project Image */
+.project-image {
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    background: #222;
+}
+
+.project-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.project-card:hover .project-image img {
+    transform: scale(1.05);
+}
+
+/* Project Content */
+.project-content {
+    padding: 25px;
+}
+
+.project-content h3 {
+    font-size: 20px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.project-content p {
+    font-size: 14px;
+    color: #ccc;
+    line-height: 1.6;
+    margin-bottom: 20px;
+}
+
+/* Tech Stack Badges */
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.tech-badge {
+    padding: 6px 12px;
+    background: rgba(255, 0, 0, 0.1);
+    border: 1px solid rgba(255, 0, 0, 0.3);
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+    color: #ff0000;
+    transition: all 0.3s ease;
+}
+
+.tech-badge:hover {
+    background: rgba(255, 0, 0, 0.2);
+    border-color: #ff0000;
+}
+
+/* Project Links */
+.project-links {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.btn-project-github,
+.btn-project-live {
+    padding: 10px 20px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.btn-project-github {
+    background: transparent;
+    color: #fff;
+    border: 2px solid #fff;
+}
+
+.btn-project-github:hover {
+    background: rgba(255, 255, 255, 0.1);
+    border-color: #fff;
+}
+
+.btn-project-live {
+    background: linear-gradient(135deg, #ff0000, #cc0000);
+    color: #fff;
+    border: 2px solid transparent;
+}
+
+.btn-project-live:hover {
+    background: linear-gradient(135deg, #ff2020, #dd0000);
+    box-shadow: 0 6px 15px rgba(255, 0, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+.btn-project-github i,
+.btn-project-live i {
+    font-size: 18px;
+}
+
+/* CTA Section */
+#projects-cta {
+    background: linear-gradient(135deg, rgba(255, 0, 0, 0.1), rgba(255, 0, 0, 0.05));
+    border: 1px solid rgba(255, 0, 0, 0.2);
+    border-radius: 12px;
+    padding: 50px;
+    text-align: center;
+    margin-bottom: 80px;
+}
+
+#projects-cta h3 {
+    font-size: 28px;
+    font-weight: 600;
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+#projects-cta p {
+    font-size: 16px;
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.btn-cta {
+    display: inline-block;
+    padding: 14px 30px;
+    background: linear-gradient(135deg, #ff0000, #cc0000);
+    color: #fff;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 16px;
+    transition: all 0.3s ease;
+}
+
+.btn-cta:hover {
+    background: linear-gradient(135deg, #ff2020, #dd0000);
+    box-shadow: 0 8px 20px rgba(255, 0, 0, 0.3);
+    transform: translateY(-2px);
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+    .projects-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .container {
+        padding: 0 20px;
+    }
+
+    .projects-header h2 {
+        font-size: 28px;
+    }
+
+    .projects-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    #projects-hero {
+        padding: 40px 0 30px;
+    }
+
+    #projects-cta {
+        padding: 40px 20px;
+    }
+
+    #projects-cta h3 {
+        font-size: 22px;
+    }
+
+    .project-content {
+        padding: 20px;
+    }
+
+    .project-content h3 {
+        font-size: 18px;
+    }
+
+    .project-image {
+        height: 180px;
+    }
+
+    .project-links {
+        flex-direction: column;
+    }
+
+    .btn-project-github,
+    .btn-project-live {
+        width: 100%;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .projects-header h2 {
+        font-size: 24px;
+    }
+
+    .projects-subtitle {
+        font-size: 14px;
+    }
+
+    .project-image {
+        height: 160px;
+    }
+
+    .project-content h3 {
+        font-size: 16px;
+    }
+
+    .project-content p {
+        font-size: 13px;
+    }
+
+    .tech-badge {
+        padding: 5px 10px;
+        font-size: 11px;
+    }
+
+    #projects-cta {
+        padding: 30px 15px;
+    }
+
+    #projects-cta h3 {
+        font-size: 18px;
+    }
+
+    #projects-cta p {
+        font-size: 14px;
+    }
+
+    .btn-cta {
+        padding: 12px 25px;
+        font-size: 14px;
+    }
+}
