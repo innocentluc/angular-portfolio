@@ -26,8 +26,8 @@ export class ProjectsComponent {
       description: 'A full-featured online shopping application with cart functionality, payment integration, and user authentication.',
       image: '/shopping.png',
       techStack: ['Angular', 'TypeScript', 'Node.js', 'MongoDB'],
-      githubUrl: 'https://github.com',
-      liveDemoUrl: 'https://demo.com'
+      githubUrl: 'https://github.com/innocentluc/',
+      liveDemoUrl: 'https://github.com/innocentluc/'
     },
     {
       id: 2,
@@ -35,8 +35,8 @@ export class ProjectsComponent {
       description: 'A modern social networking platform with real-time messaging, post sharing, and user profiles.',
       image: '/social2.png',
       techStack: ['React', 'JavaScript', 'Firebase', 'CSS'],
-      githubUrl: 'https://github.com',
-      liveDemoUrl: 'https://demo.com'
+      githubUrl: 'https://github.com/innocentluc/',
+      liveDemoUrl: 'https://github.com/innocentluc/'
     },
     {
       id: 3,
@@ -44,8 +44,8 @@ export class ProjectsComponent {
       description: 'A cross-platform music streaming application with playlist management and audio playback features.',
       image: '/music logo.png',
       techStack: ['Cordova', 'JavaScript', 'HTML/CSS', 'API'],
-      githubUrl: 'https://github.com',
-      liveDemoUrl: 'https://demo.com'
+      githubUrl: 'https://github.com/innocentluc/',
+      liveDemoUrl: 'https://github.com/innocentluc/'
     },
     {
       id: 4,
@@ -53,17 +53,17 @@ export class ProjectsComponent {
       description: 'A responsive personal portfolio showcasing projects, skills, and professional experience.',
       image: '/images/profile/innoIT.png',
       techStack: ['Angular', 'TypeScript', 'CSS', 'HTML'],
-      githubUrl: 'https://github.com',
-      liveDemoUrl: 'https://demo.com'
+      githubUrl: 'https://github.com/innocentluc/',
+      liveDemoUrl: 'https://github.com/innocentluc/'
     },
     {
       id: 5,
-      title: 'Task Management App',
-      description: 'A productivity application for managing tasks, deadlines, and team collaboration.',
+      title: 'CGPA Calculator App',
+      description: 'A productivity application for calculating GPA and keeping Track of CGPA.',
       image: '/Mastermind-01-1.jpg',
-      techStack: ['Vue', 'JavaScript', 'Node.js', 'PostgreSQL'],
-      githubUrl: 'https://github.com',
-      liveDemoUrl: 'https://demo.com'
+      techStack: ['Vue', 'JavaScript', 'Node.js', 'React'],
+      githubUrl: 'https://github.com/innocentluc/',
+      liveDemoUrl: 'https://github.com/innocentluc/'
     },
     {
       id: 6,
@@ -71,8 +71,8 @@ export class ProjectsComponent {
       description: 'A weather forecasting application with location-based predictions and interactive maps.',
       image: '/images/profile/innoIT.png',
       techStack: ['React', 'JavaScript', 'Weather API', 'CSS'],
-      githubUrl: 'https://github.com',
-      liveDemoUrl: 'https://demo.com'
+      githubUrl: 'https://github.com/innocentluc/',
+      liveDemoUrl: 'https://github.com/innocentluc/'
     }
   ];
 }

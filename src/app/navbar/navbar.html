@@ -1,7 +1,14 @@
 <nav class="navbar">
-  <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }">Home</a>
-  <a routerLink="/about" routerLinkActive="active">About</a>
-  <a routerLink="/projects" routerLinkActive="active">Projects</a>
-  <a routerLink="/services" routerLinkActive="active">Services</a>
-  <a routerLink="/contact" routerLinkActive="active">Contact</a>
+  <button class="hamburger" (click)="toggleMenu()" [class.active]="menuOpen" aria-label="Toggle navigation menu">
+    <span></span>
+    <span></span>
+    <span></span>
+  </button>
+  <div class="nav-links" [class.open]="menuOpen">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{ exact: true }" (click)="menuOpen = false">Home</a>
+    <a routerLink="/about" routerLinkActive="active" (click)="menuOpen = false">About</a>
+    <a routerLink="/projects" routerLinkActive="active" (click)="menuOpen = false">Projects</a>
+    <a routerLink="/services" routerLinkActive="active" (click)="menuOpen = false">Services</a>
+    <a routerLink="/contact" routerLinkActive="active" (click)="menuOpen = false">Contact</a>
+  </div>
 </nav>

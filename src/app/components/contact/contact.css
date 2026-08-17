@@ -128,11 +128,12 @@ form .btn2{
 
 @media (max-width: 768px) {
     #contact .container {
-        padding: 0 40px;
+        padding: 0 20px;
     }
 
     #contact .row {
         gap: 30px;
+        flex-direction: column-reverse;
     }
 
     .contact-left {
@@ -141,9 +142,40 @@ form .btn2{
 
     .contact-right {
         flex-basis: 100%;
+        width: 100%;
     }
 
     .contact-left h1 {
         font-size: 26px;
+    }
+
+    form input, textarea {
+        font-size: 16px;
+    }
+
+    form .btn2 {
+        padding: 14px 50px;
+        font-size: 16px;
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    #contact .container {
+        padding: 0 15px;
+    }
+
+    .contact-left h1 {
+        font-size: 22px;
+    }
+
+    .social-icons {
+        gap: 10px;
+    }
+
+    .social-icons .icon {
+        width: 44px;
+        height: 44px;
+        font-size: 20px;
     }
 }
