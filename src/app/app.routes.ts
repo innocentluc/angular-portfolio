@@ -6,10 +6,10 @@ import {ContactComponent} from './components/contact/contact';
 import {ProjectsComponent} from './components/projects/projects';
 
 export const routes: Routes = [
-    {path: '', component: HomeComponent},
-    {path: 'about', component: AboutComponent},
-    {path: 'services', component: ServicesComponent},
-    {path: 'contact', component: ContactComponent},
-    {path: 'projects', component: ProjectsComponent},
-    {path: '**', redirectTo: '', }
+    { path: '', component: HomeComponent, title: 'Aganyi Innocent Atabuchi | Biomedical Science Student & Software Developer' },
+    { path: 'about', component: AboutComponent, title: 'About | Aganyi Innocent Atabuchi' },
+    { path: 'services', component: ServicesComponent, title: 'Services | Aganyi Innocent Atabuchi' },
+    { path: 'contact', component: ContactComponent, title: 'Contact | Aganyi Innocent Atabuchi' },
+    { path: 'projects', component: ProjectsComponent, title: 'Projects | Aganyi Innocent Atabuchi' },
+    { path: '**', redirectTo: '', }
 ];

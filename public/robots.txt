@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aganyiinnocentatabuchi.vercel.app/sitemap.xml
